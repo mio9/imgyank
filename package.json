@@ -1,6 +1,9 @@
 {
   "name": "imgyank",
   "private": true,
+  "scripts": {
+    "build": "mkdir -p out && cp -R src/. out/"
+  },
   "devDependencies": {
     "@types/bun": "latest"
   },

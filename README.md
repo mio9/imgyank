@@ -1,15 +1,12 @@
 # imgyank
 
-To install dependencies:
+Chrome extension that yanks all images loaded on the active tab into a folder under Downloads.
+
+## Build
 
 ```bash
 bun install
+bun run build # copies src/ → out/ (gitignored)
 ```
 
-To run:
-
-```bash
-bun run 
-```
-
-This project was created using `bun init` in bun v1.3.13. [Bun](https://bun.com) is a fast all-in-one JavaScript runtime.
+Load `out/` unpacked via chrome://extensions → Developer mode → "Load unpacked".

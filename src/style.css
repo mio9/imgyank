@@ -1,0 +1,38 @@
+body {
+    font-family: system-ui, sans-serif;
+    width: 320px;
+    margin: 12px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-size: 12px;
+    color: #333;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+    margin-top: 4px;
+    padding: 6px 8px;
+}
+
+.action-btn {
+    margin-top: 14px;
+    width: 100%;
+    padding: 8px;
+    cursor: pointer;
+}
+
+#status {
+    margin-top: 10px;
+    font-size: 12px;
+    color: #666;
+    min-height: 2.5em;
+}
+
+h1 {
+    font-size: 16px;
+    margin: 0 0 8px;
+}
